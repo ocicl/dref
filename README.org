@@ -4,6 +4,6 @@ DRef is a library for definition introspection, a bit like sb-introspect, but po
 
 |---------+------------------------------------------------------------|
 | source  | git:https://github.com/melisgl/dref.git                   |
-| commit  | 6f9160a                                                    |
+| commit  | cfe1a2a                                                    |
 | systems | -depends-on dref dref/full                                |
 |---------+------------------------------------------------------------|
